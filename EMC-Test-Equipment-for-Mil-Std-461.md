@@ -4,7 +4,7 @@ In this particular session I was debugging a noisy cable design and was spending
 
 CS115 and CS116 are similar tests applied to the signal and power cables of the EUT, but with radically different input stims. CS116 applies current and voltage waveforms designed to simulate the natural resonances that occur in electrical equipment when excited by a damped sinusoidal waveform. CS115 examines the response to much faster transients, such as lighting strikes and EMP attacks and also helps characterize the relationship between different platforms with rapidly changing ground or signal events such as those typical in motor control systems and all high energy magnetic circuits.
 
-My lab colleague watched for a while then suggested a tool he’d been using for similar high energy transient response might cut my setup and test time substantially. He introduced me to [https://www.hvtechnologies.com/emc-equipment/military-avionics-test-equipment/mil3000-cs106-cs115-cs116-section-17-section-19](https://www.hvtechnologies.com/emc-equipment/military-avionics-test-equipment/mil3000-cs106-cs115-cs116-section-17-section-19) which he’d picked up at HV Technologies. 
+My lab colleague watched for a while then suggested a tool he’d been using for similar high energy transient response might cut my setup and test time substantially. He introduced me to [https://www.hvtechnologies.com/emc-equipment/military-avionics-test-equipment/mil3000-cs106-cs115-cs116-section-17-section-19](EMC Partner’s MIL3000 Military Test System) which he’d picked up at HV Technologies. 
 
 ![MIL 3000](http://www.itck.co.kr/data/file/b01/1893461394_EjTby7eV_MIL3000_Low_quality.jpg)
 
